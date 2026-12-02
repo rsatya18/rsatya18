@@ -1,7 +1,9 @@
 
-**Venkata Satyanarayana**
+# Hi, I'm Satya 👋
 
-AI / ML Engineer | GenAI & RAG | Enterprise AI Platforms
+### AI/ML Engineer | Generative AI • RAG • AI Agents • MLOps
+
+I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 5+ years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Satyanarayanarachamallu18@gmail.com)
