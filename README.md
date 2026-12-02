@@ -2,7 +2,7 @@
 
 ### AI/ML Engineer | Generative AI • RAG • AI Agents • MLOps
 
-I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 5+ years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
+I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 4 years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
 
 📍 Wisconsin, USA
 🎓 M.S. Computer & Information Sciences, Concordia University Wisconsin
