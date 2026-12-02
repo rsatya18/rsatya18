@@ -1,6 +1,6 @@
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:3b82f6,100:60a5fa&height=280&section=header&text=Venkata%20Satyanarayana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20GenAI%20%26%20RAG%20%7C%20Enterprise%20AI%20Platforms&descAlignY=55&descSize=22)
+[
+![Header](https://capsule-render.vercel.app/api?](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=220&section=header&text=Venkata%20Satyanarayana&fontSize=50&fontColor=ffffff&fontAlignY=40)type=waving&color=0:1e3a8a,50:3b82f6,100:60a5fa&height=280&section=header&text=Venkata%20Satyanarayana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20GenAI%20%26%20RAG%20%7C%20Enterprise%20AI%20Platforms&descAlignY=55&descSize=22)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Satyanarayanarachamallu18@gmail.com)
