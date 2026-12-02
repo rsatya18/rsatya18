@@ -1,4 +1,4 @@
-<div align="center">
+![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:3b82f6,100:60a5fa&height=280&section=header&text=Venkata%20Satyanarayana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20GenAI%20%26%20RAG%20%7C%20Enterprise%20AI%20Platforms&descAlignY=55&descSize=22)
 
