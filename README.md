@@ -5,7 +5,7 @@
 
 I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 4+ years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/venkata-satyanarayana-rachamallu-458637190)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-satyanarayana-rachamallu-458637190)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Satyanarayanarachamallu18@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Wisconsin%2C%20USA-FF6B6B?style=for-the-badge&logo=google-maps&logoColor=white)](https://www.google.com/maps/place/Wisconsin)
 
