@@ -1,4 +1,4 @@
-# Hi, I'm Satya 👋
+# Hi, I'm Venkata Satyanarayana 👋
 
 ### AI/ML Engineer | Generative AI • RAG • AI Agents • MLOps
 
