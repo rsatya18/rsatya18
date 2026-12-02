@@ -3,7 +3,7 @@
 
 ### AI/ML Engineer | Generative AI • RAG • AI Agents • MLOps
 
-I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 3+ years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
+I build production-grade AI systems: LLM applications, retrieval pipelines, and scalable ML platforms across **Manufacturing, Banking, and Healthcare**. I have 4+ years of experience on Azure and AWS, and I care about solutions that are secure, explainable, and tied to business results.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Satyanarayanarachamallu18@gmail.com)
@@ -15,7 +15,7 @@ I build production-grade AI systems: LLM applications, retrieval pipelines, and 
 
 ## 🎯 EXECUTIVE SUMMARY
 
-**AI/ML Engineer** with nearly 3+ years of experience at **Honeywell** building **enterprise-scale AI platforms** for **Manufacturing**. I design **production-grade LLM applications, Retrieval-Augmented Generation (RAG) systems, and AI agents**, backed by solid **MLOps, data engineering, and cloud-native deployment** on Azure and AWS.
+**AI/ML Engineer** with nearly 4+ years of experience at **Honeywell** building **enterprise-scale AI platforms** for **Manufacturing**. I design **production-grade LLM applications, Retrieval-Augmented Generation (RAG) systems, and AI agents**, backed by solid **MLOps, data engineering, and cloud-native deployment** on Azure and AWS.
 
 My work spans the full AI lifecycle: from data pipelines and feature engineering, through model development and explainability, to secure deployment, monitoring, and drift detection in production.
 
